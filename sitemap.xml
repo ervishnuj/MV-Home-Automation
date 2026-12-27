@@ -1,36 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mv-home-automation.vercel.app/</loc>
-    <lastmod>2026-10-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  
-<url>
-  <loc>https://mv-home-automation.vercel.app/home-automation-madurai.html</loc>
-</url>
-
-
-<url>
-  <loc>https://mv-home-automation.vercel.app/home-automation-ramanathapuram.html</loc>
-</url>
-
-<url>
-  <loc>https://mv-home-automation.vercel.app/home-automation-paramakudi.html</loc>
-</url>
-
-<url>
-  <loc>https://mv-home-automation.vercel.app/home-automation-rameswaram.html</loc>
-</url>
-
-<url>
-  <loc>https://mv-home-automation.vercel.app/smart-switches.html</loc>
-</url>
-<url>
-  <loc>https://mv-home-automation.vercel.app/smart-lighting.html</loc>
-</url>
-<url>
-  <loc>https://mv-home-automation.vercel.app/motorized-curtains.html</loc>
-</url>
+  <url><loc>https://mv-home-automation.vercel.app/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/services.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/solutions.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/process.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/faq.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/contact.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/home-automation-madurai.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/home-automation-ramanathapuram.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/home-automation-paramakudi.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/home-automation-rameswaram.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/smart-switches.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/smart-lighting.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://mv-home-automation.vercel.app/motorized-curtains.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
